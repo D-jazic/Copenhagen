@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Копенгаген: транспорт, билеты, музеи — практическая памятка</title>
+<style>
+:root{
+  --bg:#ffffff;--fg:#1c1c1e;--muted:#5f6368;--card:#f4f5f7;--line:#d9dce1;
+  --accent:#0a5bd3;--accent-bg:#e8f0fe;--ok:#0b7a3e;--ok-bg:#e6f4ea;--warn:#8a5a00;--warn-bg:#fff4d6;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#111214;--fg:#ececef;--muted:#a3a7ae;--card:#1d1f23;--line:#33363c;
+    --accent:#7fb0ff;--accent-bg:#1a2740;--ok:#7ed69c;--ok-bg:#15301f;--warn:#f3c969;--warn-bg:#352a10;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:17px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  padding:0 max(16px,env(safe-area-inset-left)) 40px max(16px,env(safe-area-inset-right))}
+main{max-width:760px;margin:0 auto}
+h1{font-size:1.55rem;line-height:1.25;margin:20px 0 6px}
+h2{font-size:1.3rem;margin:34px 0 10px;padding-top:6px;border-top:1px solid var(--line)}
+h3{font-size:1.08rem;margin:22px 0 6px}
+p,li{margin:6px 0}
+ul,ol{padding-left:1.25em}
+a{color:var(--accent);text-underline-offset:2px}
+small,.muted{color:var(--muted)}
+.lead{color:var(--muted);margin:0 0 14px}
+nav.toc{position:sticky;top:0;z-index:10;background:var(--bg);
+  margin:0 calc(-1*max(16px,env(safe-area-inset-left)));padding:8px max(16px,env(safe-area-inset-left));
+  border-bottom:1px solid var(--line);overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+nav.toc a{display:inline-block;min-height:44px;line-height:44px;padding:0 12px;margin-right:4px;
+  border-radius:22px;background:var(--card);text-decoration:none;color:var(--fg);font-size:.95rem}
+nav.toc a:active{background:var(--accent-bg)}
+.box{border-radius:14px;padding:14px 16px;margin:14px 0;background:var(--card)}
+.buy{background:var(--ok-bg);border:2px solid var(--ok)}
+.buy h2{border:0;margin-top:0;padding-top:0;color:var(--ok)}
+.warn{background:var(--warn-bg);border-left:4px solid var(--warn)}
+.info{background:var(--accent-bg)}
+.big{font-size:1.15rem;font-weight:600}
+.src{font-size:.82rem;color:var(--muted);white-space:normal}
+.src a{color:var(--muted)}
+.chk{font-size:.82rem;color:var(--muted)}
+.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.93rem}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+th{background:var(--card)}
+td.n{text-align:right;white-space:nowrap}
+.yes{color:var(--ok);font-weight:600}
+.no{color:#c0392b;font-weight:600}
+@media (prefers-color-scheme: dark){.no{color:#ff8a80}}
+.tag{display:inline-block;font-size:.75rem;padding:1px 7px;border-radius:9px;background:var(--warn-bg);color:var(--warn);font-weight:600}
+.steps li{margin:8px 0}
+.calc{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9rem;background:var(--card);
+  border-radius:10px;padding:10px 12px;overflow-x:auto;white-space:pre;line-height:1.55}
+footer{margin-top:36px;font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+
+<h1>Копенгаген: транспорт, проездные и музеи</h1>
+<p class="lead">Практическая памятка на 3 дня: от аэропорта до станции метро DR Byen и обратно. Все цены указаны за 1 взрослого в датских кронах (DKK). Цены проверены 13.12.2026 по официальным сайтам, ссылка стоит рядом. Что подтвердить не удалось, помечено «уточнить».</p>
+
+<nav class="toc" aria-label="Содержание">
+<a href="#buy">Что купить</a><a href="#airport">Аэропорт</a><a href="#transport">Как ездить</a><a href="#passes">Проездные</a><a href="#card">Copenhagen Card?</a><a href="#museums">Музеи</a><a href="#design">Дизайн</a><a href="#exhibitions">Выставки</a><a href="#extras">Мелочи</a><a href="#sources">Источники</a><a href="places.html"><b>Карточки мест →</b></a>
+</nav>
+
+<!-- ================= ЧТО КУПИТЬ ================= -->
+<section class="box buy" id="buy">
+<h2>Что купить</h2>
+<p class="big">City Pass Small на 96 часов: 280 DKK.</p>
+<ul>
+<li>Покупайте сразу по прилёте: в автомате в аэропорту, в автомате метро или в приложении <b>Rejsebillet</b>.</li>
+<li>Зоны 1–4 включают аэропорт. Пасс покрывает метро, автобусы, электрички S-tog и портовые автобусы (havnebus).</li>
+<li><b>Почему 96, а не 72 часа:</b> пасс, купленный в день прилёта около полудня, на 72 часа закончится около полудня в день вылета. При <b>вечернем</b> вылете дорога в аэропорт и поездки последнего дня уже не войдут. 96 часов стоят всего на 60 DKK дороже и покрывают всё. Можно и 72 часа, а в последний день после его окончания купить разовые билеты (в аэропорт 30, по городу 24). Получится почти столько же, но придётся следить за временем. <b>Ещё дешевле (250 DKK):</b> из аэропорта доехать по разовому билету (30 DKK), в первый день ходить пешком, а пасс на 72 часа купить в приложении вечером, перед первой поездкой. Тогда он закончится вечером в день вылета. Убедитесь, что этого хватит до конца поездки в аэропорт. Время окончания пишется в приложении или на билете. Проверьте его при покупке.</li>
+<li>Входные билеты в музеи покупайте отдельно, по возможности онлайн: так на 10–15 DKK дешевле.</li>
+</ul>
+<p><b>Когда вместо этого брать Copenhagen Card Discover 72 ч (1039 DKK):</b> если вы точно пойдёте в платные места из карты <b>больше чем примерно на 810 DKK</b>. Карта на 72 часа закончится около полудня в день вылета, поэтому в аэропорт понадобится разовый билет (30 DKK). Например: Тиволи + Розенборг + Национальный музей + Кристиансборг + шпиль Вор Фрельсерс + канал-тур. Расчёт <a href="#card">ниже</a>.</p>
+<p class="chk">проверено 13.12.2026 · <a href="https://dinoffentligetransport.dk/en/citypass">dinoffentligetransport.dk/citypass</a> · <a href="https://copenhagencard.com/view/prices">copenhagencard.com/view/prices</a></p>
+</section>
+
+<!-- ================= АЭРОПОРТ ================= -->
+<h2 id="airport">Из аэропорта и обратно</h2>
+
+<h3>Метро: основной вариант</h3>
+<ol class="steps">
+<li>В аэропорту идите по указателям <b>Metro</b>. Станция «Аэропорт (Københavns Lufthavn)» находится прямо у Терминала 3, над землёй.</li>
+<li>Садитесь на <b>M2</b> в сторону <b>Vanløse</b>. Это единственное направление, ошибиться нельзя.</li>
+<li>Выходите на станции <b>Кристиансхавн (Christianshavn)</b>.</li>
+<li>Пересадка на <b>M1</b> в сторону <b>Vestamager</b>. На станции одна островная платформа с двумя путями. Нужный поезд обычно отходит <b>с противоположной стороны той же платформы</b>, подниматься никуда не нужно. В эту сторону идут и M1, и M2, поэтому смотрите на табло: там должно быть <b>Vestamager</b>, а не Lufthavnen.</li>
+<li>Через 2 остановки (Islands Brygge, затем <b>DR Byen</b>) выходите. DR Byen — наземная станция с одним лифтом.</li>
+</ol>
+<p><b>Время в пути:</b> около 20–25 минут вместе с пересадкой. По данным метро, от аэропорта до центра 14 минут, плюс две остановки по M1 и ожидание поезда (это наша оценка).<br>
+<b>Как часто ходит:</b> днём поезда M1 и M2 идут каждые 2–3 минуты.</p>
+<p><b>Билет:</b> City Pass Small (зоны 1–4 включают аэропорт). Без пасса нужен <b>разовый билет на 3 зоны за 30 DKK</b>, он действует 1 ч 30 мин. Метро само пишет, что в метро вы никогда не платите больше чем за 3 зоны.</p>
+<p><b>Если метро не ходит:</b> поезд DSB или Øresundståg от аэропорта до Центрального вокзала (København H) идёт около 15 минут, билет тот же (3 зоны, 30 DKK или City Pass). От вокзала до DR Byen: S-tog или автобус, либо такси.</p>
+<p class="src">проверено 13.12.2026 · <a href="https://m.dk/en/routes-and-timetables/vanloese-koebenhavns-lufthavn/">m.dk: линия M2</a> · <a href="https://m.dk/en/routes-and-timetables/vanloese-vestamager/">m.dk: линия M1</a> · <a href="https://m.dk/en/plan-your-trip/koebenhavns-lufthavn/">m.dk: станция «Аэропорт»</a> · <a href="https://m.dk/en/travel-with-the-metro/tickets/">m.dk: билеты</a> · платформа: <a href="https://en.wikipedia.org/wiki/Christianshavn_station">Wikipedia, Christianshavn station</a></p>
+
+<h3>От станции DR Byen</h3>
+<p>Дальше идите пешком по карте в телефоне. Отель находится в нескольких минутах ходьбы от станции.</p>
+
+<h3>Такси</h3>
+<p>Дорога около <b>7 км</b>, это примерно 10–20 минут в зависимости от пробок. Расчёт по тарифу TAXA:</p>
+<div class="calc">Будни 06–18:     39 + 7 км × 11 + (10–20 мин × 6,75) ≈ 185–250 DKK
+Вечер/выходные:  49 + 7 км × 14,7 + (10–20 мин × 7)  ≈ 220–290 DKK</div>
+<p>В приложении TAXA можно заранее узнать <b>фиксированную цену</b>. Чаевые уже включены в тариф. Оплатить можно картой.</p>
+<p class="src">проверено 13.12.2026 · тарифы: <a href="https://taxa.dk/en/prices/">taxa.dk/en/prices</a> (на странице: «Prices, December 1st 2023») · расстояние: маршрутизатор OSRM, это оценка · чаевые: <a href="https://www.visitdenmark.com/business-events/news/faq">VisitDenmark FAQ</a></p>
+
+<h3>Обратно в день вылета</h3>
+<ol class="steps">
+<li>На станции DR Byen садитесь на <b>M1</b> в сторону <b>Vanløse</b> и едете 2 остановки до <b>Кристиансхавна</b>.</li>
+<li>Переходите на другую сторону платформы и садитесь на <b>M2</b> в сторону <b>Lufthavnen</b> (аэропорт). На табло должно быть «Lufthavnen», а не «Vestamager».</li>
+<li>Поезд выходит прямо в Терминал 3. Киоски самостоятельной регистрации стоят прямо на станции метро.</li>
+</ol>
+<div class="box warn">
+<p><b>Когда выезжать:</b> рассчитывайте быть в аэропорту <b>минимум за 2 часа</b> до вылета по Шенгену и за 2,5–3 часа, если рейс за пределы Шенгена (там паспортный контроль). Это общее правило, точное время уточните у авиакомпании. Например, для рейса в 21:00 выходите из отеля <b>примерно в 18:00</b> (Шенген) или <b>в 17:30</b> (вне Шенгена): дорога займёт 25–30 минут, и останется запас. Если выписались утром, оставьте багаж в отеле и заберите его перед выездом.</p>
+<p class="chk">Страница аэропорта cph.dk не открылась при проверке (доступ закрыт), поэтому время на контроль безопасности: <span class="tag">уточнить</span>.</p>
+</div>
+
+<!-- ================= КАК ЕЗДИТЬ ================= -->
+<h2 id="transport">Как работает транспорт</h2>
+<ul>
+<li><b>Метро</b> (4 линии: M1, M2, M3, M4) работает <b>круглосуточно</b>. В час пик поезда идут каждые ~2 минуты, днём, вечером и в выходные каждые ~3 минуты. Ночью с 01 до 07 интервал ~8 минут в ночи на субботу и воскресенье и ~20 минут в остальные ночи.</li>
+<li><b>S-tog</b> — городские электрички, <b>автобусы</b> Movia, <b>портовые автобусы (havnebus)</b>. Все работают по одной системе зон и билетов. Портовый автобус стоит как обычный и проходит мимо Оперы, Нюхавна (Nyhavn) и Королевской библиотеки. City Pass на нём действует.</li>
+<li><b>Зоны.</b> Город разбит на зоны, а цена разового билета зависит от числа зон. Центр и район DR Byen — это обычно 2 зоны (24 DKK). Аэропорт ↔ город — 3 зоны (30 DKK). Автомат и приложение подсказывают нужное число зон.</li>
+<li><b>Турникетов нет.</b> Билет должен быть действующим <b>в момент посадки</b>: в правилах сказано, что сесть нужно до истечения срока билета. С бумажным билетом и с City Pass в приложении ничего «прикладывать» не надо, просто держите его наготове для контролёра. Жёлтые столбики (у лифтов) нужны только для Rejsekort.</li>
+<li><b>Где купить.</b> В приложении <b>Rejsebillet</b> (оно заменило закрытое приложение DOT Billetter) и в автоматах на всех станциях метро и вокзалах: <b>там можно платить банковской картой или монетами</b> (купюры автоматы не принимают). Ещё билеты продают в магазинах 7-Eleven на станциях. В автобусе можно заплатить наличными, но водитель не всегда даст сдачу.</li>
+<li><b>Штраф</b> за проезд без билета: в метро <b>750 DKK</b>, в автобусах Movia <b>1000 DKK</b>, в поездах DSB 750 DKK. Студентам и пенсионерам скидок нет.</li>
+<li>Взрослый может бесплатно взять с собой двух детей до 12 лет.</li>
+</ul>
+<p class="src">проверено 13.12.2026 · <a href="https://m.dk/en/routes-and-timetables/vanloese-vestamager/">m.dk: интервалы</a> · <a href="https://dinoffentligetransport.dk/en/find-tickets/single-tickets/single-tickets-2-8-zones">DOT: разовые билеты</a> · <a href="https://dinoffentligetransport.dk/en/changeapp">DOT: приложение Rejsebillet</a> · <a href="https://dinoffentligetransport.dk/en/contact-us/inspection-fee">DOT: штрафы</a> · <a href="https://dinoffentligetransport.dk/en/how-to-travel/tourists">DOT: туристам</a></p>
+
+<!-- ================= ПРОЕЗДНЫЕ ================= -->
+<h2 id="passes">Проездные и карты: сравнение</h2>
+<div class="tbl">
+<table>
+<thead><tr><th>Что</th><th>Срок</th><th class="n">Цена, DKK</th><th>Зоны / аэропорт</th><th>Входы в музеи</th></tr></thead>
+<tbody>
+<tr><td>Разовый, 2 зоны</td><td>1 ч 15 мин</td><td class="n">24</td><td>центр</td><td class="no">нет</td></tr>
+<tr><td>Разовый, 3 зоны</td><td>1 ч 30 мин</td><td class="n">30</td><td>аэропорт ↔ центр, всё метро</td><td class="no">нет</td></tr>
+<tr><td>Разовый, 4 зоны</td><td>1 ч 45 мин</td><td class="n">38</td><td>—</td><td class="no">нет</td></tr>
+<tr><td rowspan="5"><b>City Pass Small</b></td><td>24 ч</td><td class="n">100</td><td rowspan="5">зоны 1–4, <span class="yes">аэропорт включён</span></td><td rowspan="5" class="no">нет</td></tr>
+<tr><td>48 ч</td><td class="n">160</td></tr>
+<tr><td>72 ч</td><td class="n">220</td></tr>
+<tr><td><b>96 ч</b></td><td class="n"><b>280</b></td></tr>
+<tr><td>120 ч</td><td class="n">340</td></tr>
+<tr><td>City Pass Large</td><td>24 / 48 / 72 / 96 / 120 ч</td><td class="n">200 / 320 / 440 / 560 / 680</td><td>зоны 1–99 (весь Большой Копенгаген)</td><td class="no">нет</td></tr>
+<tr><td rowspan="5"><b>Copenhagen Card Discover</b></td><td>24 ч</td><td class="n">589</td><td rowspan="5">зоны 1–99, <span class="yes">аэропорт включён</span></td><td rowspan="5" class="yes">80+ мест</td></tr>
+<tr><td>48 ч</td><td class="n">859</td></tr>
+<tr><td><b>72 ч</b></td><td class="n"><b>1039</b></td></tr>
+<tr><td>96 ч</td><td class="n">1219</td></tr>
+<tr><td>120 ч</td><td class="n">1419</td></tr>
+<tr><td>Copenhagen Card Hop</td><td>24 / 48 / 72 ч</td><td class="n">600 / 875 / 1050</td><td class="no">транспорт НЕ входит</td><td>40+ мест и автобусы Hop-On Hop-Off</td></tr>
+<tr><td>Rejsekort (приложение или Basiskort)</td><td>оплата за поездку</td><td class="n">скидка 20% вне часа пик</td><td>вся Дания</td><td class="no">нет</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li><b>City Pass.</b> Продаётся в приложении Rejsebillet, в автоматах в аэропорту, на станциях метро и DSB и в 7-Eleven. Сдать его можно, только пока он ещё не начал действовать.</li>
+<li><b>Copenhagen Card</b> цифровая и начинает действовать <b>с момента активации</b> в приложении. Покупайте до поездки, а активируйте в аэропорту. Тиволи по карте можно посетить один раз.</li>
+<li><b>Hop</b> нам не подходит: в ней нет метро, а значит, не будет и дороги из аэропорта.</li>
+<li><b>Rejsekort</b> не для короткой поездки. Чтобы привязать банковскую карту или Apple Pay в приложении Rejsekort, нужен датский MitID. Анонимная пластиковая Basiskort стоит 80 DKK, её ещё надо пополнять, и за 3 дня она не окупается.</li>
+</ul>
+<p class="src">проверено 13.12.2026 · <a href="https://dinoffentligetransport.dk/en/citypass">DOT: City Pass</a> · <a href="https://dinoffentligetransport.dk/en/find-tickets/single-tickets/single-tickets-2-8-zones">DOT: разовые билеты</a> · <a href="https://copenhagencard.com/view/prices">Copenhagen Card: цены</a> · <a href="https://copenhagencard.com/">Copenhagen Card: условия</a> · <a href="https://dinoffentligetransport.dk/en/find-tickets/rejsekort-app-and-basiskort">DOT: Rejsekort</a> · <a href="https://www.rejsekortapp.dk/da-dk/faa-hjaelp/generelt/priser-betaling-og-rabatter">Rejsekort: оплата и MitID</a> · <a href="https://m.dk/en/travel-with-the-metro/tickets/">m.dk: Basiskort</a></p>
+
+<!-- ================= CITY PASS VS CARD ================= -->
+<h2 id="card">City Pass или Copenhagen Card: расчёт</h2>
+
+<h3>1. Транспорт: City Pass или разовые билеты</h3>
+<div class="calc">Разовые: аэропорт 2 × 30         =  60
+        ~10 поездок по городу × 24 = 240
+                                  ------
+                                    300 DKK
+City Pass Small 96 ч              = 280 DKK  ← дешевле
+Окупается с 10 поездок по городу (60 + 10 × 24 = 300).
+
+Вариант: City Pass 72 ч             220
+  + в последний день, после его окончания:
+    по городу 24 + аэропорт 30     =  54
+                                  ------
+                                    274 DKK  (почти то же,
+                                    но надо следить за временем)</div>
+<p>Почему 96 часов: пасс на 72 часа, купленный в день прилёта около полудня, закончится около полудня в день вылета. При вечернем рейсе дорога в аэропорт в него уже не попадает. Зоны 1–4 официально «включая аэропорт Копенгагена». <span class="tag">уточнить</span> На официальной странице прямо не сказано, отсчитывается ли срок с момента покупки или с выбранного времени начала. Поэтому покупайте пасс в аэропорту, прямо перед первой поездкой, и проверьте время окончания на билете или в приложении.</p>
+
+<h3>2. Цены мест из нашего плана</h3>
+<div class="tbl">
+<table>
+<thead><tr><th>Место</th><th class="n">Взрослый, DKK</th><th>В Copenhagen Card?</th><th>Понедельник (день вылета)</th><th>Источник</th></tr></thead>
+<tbody>
+<tr><td>Тиволи (Tivoli), вход</td><td class="n">230<br><small>цена зависит от даты</small></td><td class="yes">да (1 раз)</td><td>открыт</td><td><a href="https://www.tivoli.dk/en/shop/entrance-and-ride-pass">tivoli.dk</a></td></tr>
+<tr><td>Розенборг (Rosenborg)</td><td class="n">150<br><small>онлайн 140</small></td><td class="yes">да</td><td class="no">закрыт</td><td><a href="https://denkongeligesamling.dk/en/rosenborg-castle/plan-your-visit/">denkongeligesamling.dk</a></td></tr>
+<tr><td>Национальный музей (Nationalmuseet)</td><td class="n">150<br><small>онлайн 135</small></td><td class="yes">да</td><td class="no">закрыт</td><td><a href="https://nationalmuseet.dk/en/tickets">nationalmuseet.dk</a></td></tr>
+<tr><td>Кристиансборг (Christiansborg): залы, руины, кухня, конюшни</td><td class="n">~175 за общий билет <span class="tag">уточнить</span></td><td class="yes">да</td><td class="no">закрыт</td><td>официальный сайт <a href="https://kongeligeslotte.dk/">kongeligeslotte.dk</a> на реконструкции</td></tr>
+<tr><td>Музей Торвальдсена (Thorvaldsens Museum)</td><td class="n">110</td><td class="yes">да</td><td class="no">закрыт</td><td><a href="https://www.thorvaldsensmuseum.dk/en/visit-the-museet/prices">thorvaldsensmuseum.dk</a></td></tr>
+<tr><td>Шпиль церкви Вор Фрельсерс (Vor Frelsers Kirke)</td><td class="n">70</td><td class="yes">да (бронь бесплатная)</td><td>открыт 9–20</td><td><a href="https://www.vorfrelserskirke.dk/kontakt/taarnet/">vorfrelserskirke.dk</a></td></tr>
+<tr><td>Глиптотека (Glyptotek)</td><td class="n">150<br><small>онлайн 135</small></td><td class="yes">да</td><td class="no">закрыта</td><td><a href="https://glyptoteket.com/visit/tickets">glyptoteket.com</a></td></tr>
+<tr><td>Галерея SMK (Statens Museum for Kunst)</td><td class="n">140</td><td class="yes">да</td><td class="no">закрыта</td><td>по <a href="https://copenhagencard.com/attractions/851">copenhagencard.com</a> и visitcopenhagen.com (сайт smk.dk не открывается)</td></tr>
+<tr><td>Канал-тур Stromma «Classic», 1 ч</td><td class="n">169<br><small>онлайн за 3+ дня 148</small></td><td class="yes">да (от Ved Stranden 26)</td><td>ходит</td><td><a href="https://www.stromma.com/en-dk/copenhagen/sightseeing/sightseeing-by-boat/grand-tour/">stromma.com</a></td></tr>
+<tr><td>Круглая башня (Rundetårn)</td><td class="n">60</td><td class="no">нет</td><td>открыта 10–21</td><td><a href="https://www.rundetaarn.dk/en/visit-us/">rundetaarn.dk</a></td></tr>
+<tr><td>Купол Мраморной церкви (Marmorkirken)</td><td class="n">50</td><td class="no">нет</td><td>экскурсий нет</td><td><a href="https://www.marmorkirken.dk/">marmorkirken.dk</a></td></tr>
+</tbody>
+</table>
+</div>
+<p class="chk">Все цены проверены 13.12.2026.</p>
+<ul>
+<li><b>Шпиль Вор Фрельсерс (Vor Frelsers Kirke)</b> в декабре открыт: закрыт он только в январе и 24–25 декабря. Но <b>в дождь, снег и сильный ветер его временно закрывают</b>, потому что медные ступени скользкие. В пятницу–понедельник примерно с 10 до 17 могут потребовать онлайн-бронь.</li>
+<li><b>Канал-туры зимой ходят:</b> лодки крытые и отапливаемые, рейсов несколько в день. С 1 октября по 3 января с Нюхавна ходят только рейсы с живым гидом.</li>
+<li><b>Купол Мраморной церкви (Marmorkirken)</b> открыт только по <b>субботам и воскресеньям в 13:30</b>, до 15 человек, без предварительной записи. В непогоду и во время служб экскурсии нет.</li>
+<li><b>Понедельник (день вылета):</b> Розенборг, Национальный музей, Глиптотека, Торвальдсен, SMK и Кристиансборг закрыты. Копенгагенская карта в этот день почти ничего не даёт. Открыты: Датский центр архитектуры (BLOX), Круглая башня, шпиль церкви Спасителя (Вор Фрельсерс), Тиволи, магазины и шоурумы.</li>
+</ul>
+
+<h3>3. Окупается ли Copenhagen Card Discover 72 ч</h3>
+<div class="calc">Карта 72 ч закончится около полудня в день вылета,
+потом нужны билеты (по городу 24 + аэропорт 30 = 54).
+Карта 1039 + 54 = 1093 = транспорт (City Pass 96 ч, 280) + 813 на входы.
+Значит, карта выгодна, только если входы ИЗ КАРТЫ,
+куда вы реально пойдёте, стоят больше ~810 DKK.
+
+Спокойный план (5 мест):
+  Тиволи 230 + Розенборг 150 + Нацмузей 150
+  + шпиль 70 + канал-тур 169             = 769  &lt; 813
+  → City Pass + билеты дешевле на 44 DKK
+    (с онлайн-ценами: 230+140+135+70+148 = 723,
+     выгода City Pass уже 90 DKK)
+
+Плотный план (6+ мест):
+  769 + Кристиансборг ~175               ≈ 944  &gt; 813
+  → карта выгоднее на ~130 DKK
+  + Глиптотека 150 / Торвальдсен 110 / SMK 140
+    каждое место ещё увеличивает выгоду карты.
+
+Круглая башня (60) и купол Мраморной церкви (50)
+в карту не входят — платите за них в любом случае.</div>
+<div class="box info">
+<p><b>Вывод.</b> Музеи работают только в пятницу (после прилёта), субботу и воскресенье, а световой день короткий. При неспешном ритме (прогулка, обед, отдых) реально успеть <b>4–5 платных мест</b>, и тогда выгоднее <b>City Pass Small 96 ч + билеты</b>. Берите Copenhagen Card, только если план плотный: Тиволи, Розенборг, Национальный музей, Кристиансборг, шпиль, канал-тур и ещё хотя бы один музей. Это примерно 3 больших музея в день.</p>
+</div>
+<p class="src">проверено 13.12.2026 · <a href="https://copenhagencard.com/attractions">copenhagencard.com: список мест</a> · <a href="https://copenhagencard.com/view/prices">цены карты</a> · <a href="https://denkongeligesamling.dk/en/rosenborg-castle/plan-your-visit/opening-hours/">Розенборг: часы работы</a> · <a href="https://nationalmuseet.dk/en/page/opening-hours">Нацмузей: часы работы</a></p>
+
+<!-- ================= МУЗЕИ ================= -->
+<h2 id="museums">Музеи: топ-5 и что в них смотреть</h2>
+<p class="box info"><b>Подробные карточки всех мест</b> (33 места: музеи, дизайн-шоурумы, LEGO и <a href="places.html#market">рождественские рынки и катки</a>; часы на Пт–Пн, билеты, выставки, ссылка на карту): <a href="places.html">places.html</a></p>
+<p>Эти пять музеев чаще всего советуют тем, кто впервые в Копенгагене. Мы сверили 7 больших путеводителей: Time Out, Lonely Planet, VisitCopenhagen, Rick Steves, Wikivoyage, Afar и Michelin. <b>В понедельник все пять закрыты.</b> С Copenhagen Card Discover вход во все пять бесплатный.</p>
+<div class="tbl"><table>
+<tr><th>Музей</th><th>Часы</th><th class="n">Взрослый, DKK</th><th>Сколько нужно</th></tr>
+<tr><td><b>1. Национальный музей</b><br><small>Ny Vestergade 10, центр</small></td><td>Вт–Вс 10–17</td><td class="n">150 (онлайн 135)</td><td>2,5–3 ч</td></tr>
+<tr><td><b>2. Глиптотека Карлсберга</b><br><small>Dantes Plads 7, у Тиволи</small></td><td>Вт–Вс 10–17, Чт до 21</td><td class="n">150 (онлайн 135)</td><td>2–2,5 ч</td></tr>
+<tr><td><b>3. SMK, Национальная галерея</b><br><small>Sølvgade 48, у Розенборга</small></td><td>Вт–Вс 10–18, Ср до 20</td><td class="n">140</td><td>2–3 ч</td></tr>
+<tr><td><b>4. Луизиана</b><br><small>Хумлебек, 43 мин на поезде</small></td><td>Вт–Пт 11–22, Сб–Вс 11–18</td><td class="n">145</td><td>полдня с дорогой</td></tr>
+<tr><td><b>5. Музей дизайна</b><br><small>Bredgade 68, у Амалиенборга</small></td><td>Вт–Вс 10–18, Чт до 20</td><td class="n">140</td><td>1,5–2 ч</td></tr>
+</table></div>
+
+<section class="box">
+<h3>1. Национальный музей (Nationalmuseet)</h3>
+<p>Главный исторический музей Дании: от каменного века через викингов до XIX века. Если идти только в один музей, то в этот.</p>
+<p><b>Обязательно посмотреть:</b></p>
+<ul>
+<li><b>Солнечная колесница</b> (Solvognen), первый этаж, «Доисторическая Дания». Бронзовый конь везёт позолоченный солнечный диск. Это главный экспонат музея: так люди бронзового века представляли себе мир.</li>
+<li><b>Девушка из Эгтведа:</b> одно из лучших сохранившихся погребений бронзового века в Европе, с юбкой из шнуров и бронзовым поясным диском.</li>
+<li><b>Котёл из Гундеструпа:</b> серебряный котёл железного века.</li>
+<li><b>Золотые рога.</b> Это копии: оригиналы украли и переплавили в 1802 году.</li>
+<li><b>Викинги:</b> выставка «Пророчество провидицы» на втором этаже. Там золотое кольцо в 1,8 кг, которое, вероятно, носил король.</li>
+<li><b>Средние века и Ренессанс</b> («Короли, война и Христос»), второй этаж: алтарь Кристиана II и гобелены Кронборга.</li>
+</ul>
+<p><b>Временные выставки:</b></p>
+<ul>
+<li><b>«Мечта о Рождестве»</b> (The Dream of Christmas), до 2–3 января 2027: датские рождественские гостиные 1976 и 2026 годов и комикс о Рождественском перемирии 1914 года.</li>
+<li><b>Клад из Рольда</b> (Roldskatten), <b>только до 29 декабря 2026</b>: шесть золотых браслетов викингов, третья по величине находка золота эпохи викингов в Дании.</li>
+</ul>
+<p><b>Совет:</b> билет онлайн дешевле на 15 DKK. Рюкзаки в залы не пускают; бесплатные шкафчики есть у входа. Начинайте с первого этажа. Бесплатных дней нет.</p>
+<p class="src"><a href="https://nationalmuseet.dk/en/exhibitions/10-must-see-things-at-the-museum">10 must-see (nationalmuseet.dk)</a> · <a href="https://nationalmuseet.dk/en/page/opening-hours">часы и цены</a> · <a href="https://nationalmuseet.dk/en/exhibitions/the-dream-of-christmas">The Dream of Christmas</a> · <a href="https://nationalmuseet.dk/en/events/viking-gold-hoard">клад из Рольда</a></p>
+</section>
+
+<section class="box">
+<h3>2. Новая глиптотека Карлсберга (Ny Carlsberg Glyptotek)</h3>
+<p>Музей, построенный на деньги пивоваров Carlsberg: античная скульптура и французское искусство XIX века. Внутри стеклянный купол с пальмами, лучшее место, чтобы согреться.</p>
+<p><b>Обязательно посмотреть:</b></p>
+<ul>
+<li><b>Зимний сад</b> (Vinterhaven): пальмовый зал под стеклянным куполом 1906 года, сердце музея. Здесь же кафе Picnic.</li>
+<li><b>Римские портреты:</b> больше 400 голов, почти полная серия императоров. Лучшие — Помпей Великий, Калигула и Август.</li>
+<li><b>Роден</b> (залы 33–34): мрамор и гипсы, по которым видно, как он работал.</li>
+<li><b>Дега:</b> «Маленькая четырнадцатилетняя танцовщица». Здесь полный набор из 72 бронз Дега, такой есть всего в нескольких музеях мира.</li>
+<li><b>Гоген</b> (около 60 работ), Моне, Сезанн и Ван Гог: выставка «Gauguin &amp; Kihara».</li>
+</ul>
+<p><b>Временная выставка:</b> <b>«Сила моды в Римской империи»</b> (The Power of Fashion in the Roman Empire), до 29 марта 2027. Главная выставка сезона: как римляне одеждой и украшениями показывали статус.</p>
+<p><b>Совет:</b> билет онлайн дешевле на 15 DKK. В кафе Зимнего сада в выходные столики не бронируют, поэтому приходите до 12 или после 14. Музей в 2 минутах от Тиволи и Центрального вокзала. Музей закрыт 23–26 декабря. Про террасу на крыше в декабре информации нет, на неё не рассчитывайте.</p>
+<p class="src"><a href="https://glyptoteket.com/visit/opening-hours">часы</a> · <a href="https://glyptoteket.com/visit/tickets">билеты</a> · <a href="https://glyptoteket.com/exhibitions/current-exhibitions/power-fashion">Power of Fashion</a> · <a href="https://glyptoteket.com/exhibitions/permanent-exhibitions/french-art-1870">французское искусство</a></p>
+</section>
+
+<section class="box">
+<h3>3. SMK, Национальная галерея Дании (Statens Museum for Kunst)</h3>
+<p>Главный художественный музей страны: датский «Золотой век», Хаммерсхёй, Матисс и старые мастера. Он работает до 18:00, дольше других, поэтому хорош на время после заката.</p>
+<p><b>Обязательно посмотреть:</b></p>
+<ul>
+<li><b>Датский Золотой век</b> (первая половина XIX века): Эккерсберг и Кёбке, «Вид с Доссерингена». Это самое большое в мире собрание этой эпохи.</li>
+<li><b>Вильгельм Хаммерсхёй:</b> тихие серые интерьеры его квартиры на Страндгаде в Кристиансхавне. Самый известный за границей датский художник.</li>
+<li><b>Матисс:</b> «Портрет мадам Матисс. Зелёная полоса» (1905), икона фовизма.</li>
+<li><b>Мантенья:</b> «Христос — страдающий Искупитель», лучший старый мастер музея. <span class="tag">уточнить</span> Зал европейского искусства 1300–1800, похоже, закрыт с ноября 2026 на перестройку экспозиции.</li>
+<li><b>«Улица скульптур»</b> (Skulpturgaden): стеклянная галерея между старым зданием и пристройкой, с видом на парк.</li>
+</ul>
+<p><b>Временная выставка:</b> <b>«Парная терапия»</b> (Couples Therapy / Parterapi), до 24 января 2027. Четыре датских художественных дуэта об отношениях, сообществе и государстве всеобщего благосостояния.</p>
+<p><b>Совет:</b> SMK удобно совместить с Розенборгом, это 10 минут через Королевский сад. Кафе Magnolia на первом этаже, с видом на парк.</p>
+<p class="src">Музей работает. Сайт smk.dk у нас не открывается, поэтому часы, цена и выставки взяты из <a href="https://copenhagencard.com/attractions/851">copenhagencard.com</a> и <a href="https://www.visitcopenhagen.com/copenhagen/planning/smk-the-national-gallery-of-denmark-gdk427321">visitcopenhagen.com</a>. Работы: <a href="https://artsandculture.google.com/story/1gWR4ajPkOq1Kg">10 шедевров SMK (Google Arts &amp; Culture)</a></p>
+</section>
+
+<section class="box">
+<h3>4. Луизиана (Louisiana Museum of Modern Art)</h3>
+<p>Самый известный музей Дании, хотя он не в Копенгагене: современное искусство в стеклянных галереях над морем. Time Out и Lonely Planet ставят его на первое место.</p>
+<p><b>Обязательно посмотреть:</b></p>
+<ul>
+<li><b>Зал Джакометти</b> (северное крыло): одно из крупнейших в мире собраний его скульптур.</li>
+<li><b>Яёи Кусама, «Сияющие огни душ»</b> (южное крыло): зеркальная комната с бесконечными огнями. Бывает небольшая очередь.</li>
+<li><b>Парк скульптур над проливом Эресунн:</b> Генри Мур на краю обрыва, Ричард Серра в овраге. Смотреть только пока светло.</li>
+<li><b>Терраса Колдера</b> и кафе с видом на море и Швецию.</li>
+<li><b>Стеклянные переходы</b> между старой виллой и крыльями: искусство прямо на фоне парка. В этом вся идея Луизианы.</li>
+</ul>
+<p><b>Временные выставки:</b></p>
+<ul>
+<li><b>Трейси Эмин</b>, ретроспектива за почти 40 лет, до 18 апреля 2027.</li>
+<li><b>Ремедиос Варо</b>, испано-мексиканская сюрреалистка, первая большая выставка в европейском музее, <b>до 10 января 2027</b>.</li>
+<li><b>«Dreams have no title»</b>: 99 работ из собрания за почти сто лет, до 17 мая 2027.</li>
+</ul>
+<p><b>Как добраться:</b> региональный поезд (Re) в сторону <b>Helsingør</b> от Центрального вокзала (København H) или от Нёррепорта до станции <b>Humlebæk</b>. Поезд идёт 43 минуты без пересадок и ходит каждые 15 минут. От станции 10–15 минут пешком.</p>
+<p><b>Билет на поезд:</b> <b>City Pass Small сюда не действует</b>, это 9 зон. Нужен отдельный билет: 66 DKK в одну сторону, 132 DKK туда и обратно (в приложении Rejsebillet или DSB). Copenhagen Card Discover покрывает и поезд, и вход.</p>
+<p><b>Совет:</b> приезжайте к открытию в 11, сначала парк и терраса, пока светло (закат около 15:40), потом залы. Онлайн-билет стоит столько же, бронировать время не нужно. По вторникам–пятницам музей открыт до 22.</p>
+<p class="src"><a href="https://louisiana.dk/en/plan-your-visit/opening-hours/">часы и цены</a> · <a href="https://louisiana.dk/en/plan-your-visit/getting-here-and-parking/">как добраться</a> · <a href="https://louisiana.dk/en/exhibitions/current/">выставки</a> · <a href="https://www.rejseplanen.dk/">rejseplanen.dk</a> (поезд и цена, проверено 13.12.2026) · <a href="https://publictransport.dk/tickets/citypass">City Pass: зоны</a></p>
+</section>
+
+<section class="box">
+<h3>5. Музей дизайна Дании (Designmuseum Danmark)</h3>
+<p>Почему датские стулья знает весь мир. Музей стоит в здании первой больницы Дании (1750-е), прямо на улице Бредгаде, по пути от Амалиенборга к Русалочке.</p>
+<p><b>Обязательно посмотреть:</b></p>
+<ul>
+<li><b>«Тоннель стульев»</b> на выставке «Danish Modern»: 125 стульев от пола до потолка, от Вегнера и Арне Якобсена до Имзов.</li>
+<li><b>«Комната для женщины» Коре Клинта</b>, отца датской мебели. С неё начинается «Danish Modern».</li>
+<li><b>Само здание:</b> больница Фредерика 1750-х. В 1920-х Клинт перестроил её под музей и спроектировал всю обстановку.</li>
+<li><b>«WONDER»</b>: старое собрание, в том числе одна из лучших в мире коллекций японских гард мечей (цуба).</li>
+<li><b>Датское серебро:</b> от модерна до наших дней.</li>
+</ul>
+<p><b>Временные выставки:</b> <b>Хенрик Вибсков</b> (мода, музыка, инсталляции, до февраля 2027) и <b>«LABORATORIUM Kim Buck»</b> (ювелир, до 9 мая 2027). Рождественский стол от Skov Studio стоит до 30 декабря.</p>
+<p><b>Совет:</b> кафе FORMAT во внутреннем дворе работает без билета в музей, так что это хорошая остановка на кофе на прогулке по Бредгаде. Большие сумки, рюкзаки и зонты оставляйте в шкафчиках справа от входа. Коллекция фарфора сейчас закрыта.</p>
+<p class="src"><a href="https://designmuseum.dk/en/besog-os/opening-hours-admission-2/">часы и цены</a> · <a href="https://designmuseum.dk/en/exhibition/danish-modern/">Danish Modern</a> · <a href="https://designmuseum.dk/en/exhibition">выставки</a></p>
+</section>
+
+<h3>Если останется время</h3>
+<ul>
+<li><b>Розенборг (Rosenborg Slot)</b>: замок Кристиана IV, коронные регалии в подвале. Вт–Вс 10–16, вход по двухчасовым окнам (10–12, 12–14, 14–16), онлайн 140 DKK, на месте 150. Рюкзаки нельзя. <b>Купить онлайн</b> можно только на <a href="https://denkongeligesamling.dk/rosenborg-slot/planlaeg-dit-besoeg/aabningstider-og-billetpriser/">датской странице</a>: выберите дату (Vælg dato), время (Vælg tidspunkt) и количество (Vælg antal). На английской странице кнопки покупки нет.</li>
+<li><b>Собрание Давида (Davids Samling)</b> (Davids Samling): <b>вход всегда бесплатный</b>. Лучшее в Скандинавии собрание исламского искусства (3–4 этажи, на ресепшене берите бесплатный планшет с аудио). Вт–Вс 10–17, Ср до 21. Напротив Королевского сада. <a href="https://www.davidmus.dk/planlaeg-dit-besog?culture=en-us">davidmus.dk</a></li>
+<li><b>Музей Сопротивления (Frihedsmuseet)</b> (Frihedsmuseet): оккупация 1940–1945, рыбацкая лодка, на которой евреи бежали в Швецию, столбы для расстрелов. Вт–Вс 10–17, 130 DKK. Рядом с Кастеллетом. <a href="https://frihedsmuseet.dk/en/practical-information">frihedsmuseet.dk</a></li>
+<li><b>Музей Торвальдсена (Thorvaldsens Museum)</b>: следующий по популярности после пятёрки. Вт–Вс 10–17, 110 DKK, по средам бесплатно. <a href="https://www.thorvaldsensmuseum.dk/en/visit-the-museet/prices">thorvaldsensmuseum.dk</a></li>
+</ul>
+<p class="src">проверено 13.12.2026 · рейтинг собран по Time Out, Lonely Planet, VisitCopenhagen, Rick Steves, Wikivoyage, Afar, Michelin</p>
+
+<!-- ================= ДИЗАЙН ИНТЕРЬЕРА ================= -->
+<h2 id="design">Скандинавский интерьер и дизайн</h2>
+<p>Два вида мест. <b>Музеи и выставки</b> платные, но с историей. <b>Шоурумы датских брендов</b> бесплатны: это обставленные комнаты и квартиры, по сути маленькие выставки. Большинство шоурумов мебельных брендов <b>по воскресеньям закрыты</b>, а большие магазины на Амагерторв открыты.</p>
+
+<h3>Музеи и выставки</h3>
+<section class="box">
+<p><b>1. Дом Финна Юля</b> (Finn Juhls Hus, при музее Ордрупгор). Дом, который великий мебельщик построил для себя в 1942 году и где жил до 1989-го. Внутри его собственная мебель на своих местах: кресло «Вождь», диван «Поэт», FJ 45. Это лучший сохранившийся датский дом середины века, по которому можно ходить.</p>
+<ul>
+<li><b>Когда:</b> Сб–Вс 11–17, ходите сами. Вт–Пт только с гидом, короткими слотами. Пн закрыто.</li>
+<li><b>Цена:</b> билет в музей 140 DKK плюс 75 DKK за дом. Дом бронируется онлайн на время, мест мало. С Copenhagen Card музей бесплатно, дом всё равно 75.</li>
+<li><b>Дорога:</b> электричка S-tog, линия C, до Klampenborg, затем автобус 388 до «Vilvordevej». Всего около 40 минут. <b>City Pass Small сюда, скорее всего, не действует</b> (зона 40): купите отдельный билет в приложении. Это полдня.</li>
+</ul>
+<p class="src"><a href="https://museumordrupgaard.dk/finn-juhls-hus">museumordrupgaard.dk</a> · <a href="https://museumordrupgaard.dk/en/åbningstider">часы</a> · <a href="https://billet.ordrupgaard.dk/en/tickets">билеты</a> · <span class="tag">уточнить</span> зону в приложении</p>
+</section>
+
+<section class="box">
+<p><b>2. Музей дизайна</b> (Bredgade 68; подробно см. <a href="#museums">выше</a>). Выставка «Danish Modern»: «тоннель» из 125 стульев, «Комната для женщины» Коре Клинта и оригинальная «Франкфуртская кухня» 1926 года, прообраз всех встроенных кухонь. Рядом, в 5 минутах, <b>Музей Амалиенборга</b>: сохранённые кабинеты и гостиные королей 1863–1972 годов (Вт–Вс 10–16).</p>
+<p class="src"><a href="https://designmuseum.dk/en/exhibition/danish-modern/">Danish Modern</a> · <a href="https://denkongeligesamling.dk/en/amalienborg-museum/plan-your-visit/opening-hours/">Музей Амалиенборга</a></p>
+</section>
+
+<section class="box">
+<p><b>3. Национальный музей: как жили датчане.</b> На выставке «Мечта о Рождестве» стоят две гостиные, 1976 и 2026 годов, и за праздничный стол можно сесть. В <b>субботу и воскресенье в 11:00</b> идёт экскурсия на английском «Danish Christmas Through Time» (50 DKK плюс билет). Она проходит по историческим интерьерам: дом купца XVII века, крестьянский дом XVIII века, бюргерская квартира 1820 года.</p>
+<p class="src"><a href="https://nationalmuseet.dk/en/events/danish-christmas-through-time">экскурсия</a> · <a href="https://nationalmuseet.dk/en/exhibitions/the-dream-of-christmas">The Dream of Christmas</a></p>
+</section>
+
+<section class="box">
+<p><b>4. Датский центр архитектуры</b> (DAC, здание BLOX, Bryghuspladsen 10, за Чёрным бриллиантом). Постоянная выставка «So Danish!» о тысяче лет датской архитектуры и дизайна: стул Пантона, «Ракушка» Вегнера, обезьянка Кая Бойсена и люстра из 81 лампы Flowerpot. Ещё там есть 40-метровая горка.</p>
+<ul>
+<li><b>Когда:</b> Пн и Пт 10–21, Сб–Вс 10–18. <b>Это одно из немногих мест, открытых в понедельник.</b> Бесплатная экскурсия на английском в Сб и Вс в 11:00.</li>
+<li><b>Цена:</b> 135 DKK, онлайн на 10% дешевле.</li>
+</ul>
+<p class="src"><a href="https://dac.dk/en/plan-your-visit">dac.dk</a> · <a href="https://dac.dk/en/calendar">календарь</a></p>
+</section>
+
+<section class="box">
+<p><b>5. Музей под открытым небом</b> (Frilandsmuseet, Kongens Lyngby). Девять исторических домов 1800–1910 годов, к Рождеству убранных по-старинному, в том числе усадьба 1910 года. В декабре открыт Сб–Вс 10–16 и в понедельник перед Рождеством 10–14. 150 DKK, онлайн 135. Электричка до Sorgenfri (вне City Pass Small), всё на улице, одевайтесь тепло.</p>
+<p class="src"><a href="https://frilandsmuseet.dk/en/page/opening-hours">часы</a> · <a href="https://frilandsmuseet.dk/en/events/christmas-program-at-the-open-air-museum">рождественская программа</a></p>
+</section>
+
+<h3>Бесплатные шоурумы</h3>
+<p><b>Маршрут на 2 часа</b> (лучше в пятницу или субботу; около 1,8 км): от метро Gammel Strand до метро Marmorkirken.</p>
+<ol class="steps">
+<li><b>Royal Copenhagen</b>, Amagertorv 6, в доме 1616 года. Наверху бесплатная выставка <b>«Рождественские столы»</b>: известные люди накрывают праздничный стол из фарфора. Пн–Пт 10–18, Сб 10–17, Вс 11–15.</li>
+<li><b>Illums Bolighus</b>, Amagertorv 10: три этажа датского дома, от мебели до посуды. В декабре примерно 10–20, Вс 10–19.</li>
+<li><b>HAY House</b>, Østergade 61, 2-й этаж (вход с Амагерторв): квартира-магазин HAY с видом на площадь. В декабре Пн–Сб 10–19, Вс 11–19.<br><small>Только в пятницу: шоурум-мансарда <b>Fredericia</b>, Løvstræde 1, 4–5 этаж, Пн–Пт 10–17, на новогодние праздники закрывается (даты на сайте).</small></li>
+<li><b>Carl Hansen &amp; Søn</b>, Bredgade 33: классика Вегнера (стул Wishbone) в особняке 1794 года. Пн–Пт 10–18, Сб 10–16, Вс закрыто.<br><small>Или <b>&amp;Tradition</b>, Kronprinsessegade 4: обставленный городской дом. Обычно туда только по записи, но в предрождественские недели он работает как открытый подарочный магазин: Пн–Пт 10–18, Сб 10–17 (последний день — на сайте).</small></li>
+<li><b>Frama</b>, Fredericiagade 57: минималистичная мебель в аптеке 1878 года с оригинальными деревянными шкафами. Наверное, самый атмосферный дизайн-магазин города. Рядом кафе Apotek 57. Пн–Пт 10–17, <b>Сб–Вс 10–15</b>.</li>
+</ol>
+<p><b>Ещё</b></p>
+<ul>
+<li><b>Georg Jensen</b> (серебро), Amagertorv 4, рядом с Royal Copenhagen. Пт до 20, Вс 11–15:30.</li>
+<li><b>Vipp</b>, Ny Østergade 34: магазин-квартира. Квартира наверху только по записи.</li>
+<li><b>Fritz Hansen</b> (стулья Арне Якобсена), Valkendorfsgade 4. По воскресеньям закрыт.</li>
+<li><b>Audo House</b>, Århusgade 130, Нордхавн (метро M4 Orientkaj): дом-шоурум в стиле Norm Architects с кафе. Открыт и в воскресенье, 10–16.</li>
+<li><b>Ferm Living</b>, Kuglegårdsvej 1–5, Хольмен: «тёплый» шоурум-дом с кафе. Сб–Вс 10–16.</li>
+</ul>
+<p><b>Воскресный вариант:</b> Royal Copenhagen (с 11), Illums Bolighus, HAY, Georg Jensen, затем Frama (до 15) или Audo House (до 16).</p>
+<p class="src">проверено 13.12.2026 по сайтам брендов · <a href="https://royalcopenhagen.com/pages/christmas-tables-2026">Christmas Tables</a> · <a href="https://www.hay.com/functions/hay-stores/hay-stores-denmark">HAY</a> · <a href="https://www.carlhansen.com/en/stores/flagship-store-copenhagen">Carl Hansen</a> · <a href="https://www.andtradition.com/journal/tradition-gift-shop">&amp;Tradition</a> · <a href="https://framacph.com/store/copenhagen">Frama</a> · <a href="https://fredericia.com/showroom-copenhagen">Fredericia</a> · <a href="https://audocph.com/pages/visit-us">Audo</a> · <a href="https://fermliving.com/pages/boutique-and-showroom">Ferm Living</a> · <span class="tag">уточнить</span> часы Illums Bolighus, Fritz Hansen и Vipp на неделю перед Рождеством</p>
+
+<!-- ================= ВЫСТАВКИ ================= -->
+<h2 id="exhibitions">Все выставки и билеты: сводка</h2>
+
+<h3>Как устроены билеты</h3>
+<div class="tbl"><table>
+<tr><th>Музей</th><th>Билет</th></tr>
+<tr><td>Национальный музей (Nationalmuseet)</td><td><span class="yes">Без даты и времени.</span> Действует 1 год со дня покупки, вход во <b>все</b> выставки, в тот же день можно выйти и вернуться. Онлайн 135 вместо 150.</td></tr>
+<tr><td>Глиптотека (Glyptoteket)</td><td><span class="yes">Без времени.</span> Онлайн-билет действует 1 год.</td></tr>
+<tr><td>Луизиана (Louisiana)</td><td><span class="yes">Без времени.</span> Действует 1 год, на одно посещение. Онлайн цена та же.</td></tr>
+<tr><td>Музей Сопротивления (Frihedsmuseet)</td><td><span class="yes">Без времени.</span> Действует 1 год.</td></tr>
+<tr><td>Собрание Давида (Davids Samling)</td><td><span class="yes">Бесплатно</span>, билет не нужен.</td></tr>
+<tr><td>Розенборг (Rosenborg Slot)</td><td><span class="no">Окна по 2 часа</span> (10–12, 12–14, 14–16). Онлайн 140 DKK, на месте 150. Купить онлайн можно только на <a href="https://denkongeligesamling.dk/rosenborg-slot/planlaeg-dit-besoeg/aabningstider-og-billetpriser/">датской странице</a> (Vælg dato → Vælg tidspunkt → Vælg antal). Ещё есть «Slotspas» за 245 DKK: Розенборг, Амалиенборг и Кристиансборг за 3 дня.</td></tr>
+<tr><td>Дом Финна Юля (Finn Juhls Hus)</td><td><span class="no">Слот на время</span>, онлайн, мест мало (75 DKK, плюс билет в музей Ордрупгор).</td></tr>
+<tr><td>SMK, Музей дизайна, DAC</td><td>Слоты не упоминаются, покупка в кассе или онлайн. <span class="tag">уточнить</span></td></tr>
+</table></div>
+<p class="src"><a href="https://nationalmuseet.dk/en/tickets/admission-ticket">Нацмузей: «valid for 1 year… access to all exhibitions»</a> · <a href="https://glyptoteket.com/visit/tickets">Глиптотека</a> · <a href="https://louisiana.dk/en/plan-your-visit/opening-hours/">Луизиана</a> · <a href="https://frihedsmuseet.dk/en/practical-information">Музей Сопротивления</a> · <a href="https://denkongeligesamling.dk/rosenborg-slot/planlaeg-dit-besoeg/aabningstider-og-billetpriser/">Розенборг: билеты (датская страница)</a></p>
+
+<h3>Временные выставки в декабре</h3>
+<p>Обычно они входят в обычный билет музея. Ссылка ведёт на страницу выставки.</p>
+<div class="tbl"><table>
+<tr><th>Музей</th><th>Выставка</th><th>До</th><th>Что это</th></tr>
+<tr><td rowspan="5">Национальный музей</td><td><a href="https://nationalmuseet.dk/en/events/viking-gold-hoard">Клад из Рольда</a></td><td class="n"><b>29.12.2026</b></td><td>Шесть золотых браслетов викингов (950–1000 гг.)</td></tr>
+<tr><td><a href="https://nationalmuseet.dk/en/exhibitions/the-dream-of-christmas">The Dream of Christmas</a></td><td class="n">~03.01.2027</td><td>Датское Рождество: гостиные 1976 и 2026 годов, комикс о Рождественском перемирии 1914 года</td></tr>
+<tr><td><a href="https://nationalmuseet.dk/en/exhibitions/the-viking-sorceress">The Viking Sorceress</a></td><td class="n">—</td><td>Викинги через мифы и пророчество провидицы; золотое кольцо в 1,8 кг</td></tr>
+<tr><td><a href="https://nationalmuseet.dk/en/exhibitions/land-unknown">Land Unknown</a></td><td class="n">—</td><td>Пять датских экспедиций: от Аравии 1761 года до первого датчанина в космосе</td></tr>
+<tr><td><a href="https://nationalmuseet.dk/en/exhibitions/ka-ching">KA-CHING!</a></td><td class="n">—</td><td>Игровая выставка о деньгах, с «денежной ванной»</td></tr>
+<tr><td rowspan="4">Глиптотека</td><td><a href="https://glyptoteket.com/exhibitions/current-exhibitions/power-fashion">The Power of Fashion in the Roman Empire</a></td><td class="n">29.03.2027</td><td>Главная выставка: как римляне одеждой и украшениями показывали власть</td></tr>
+<tr><td><a href="https://glyptoteket.com/exhibitions/current-exhibitions/gauguin-impressions">Gauguin &amp; Kihara</a></td><td class="n">—</td><td>Гоген из коллекции музея и видео Юки Кихары, спорящее с его Таити</td></tr>
+<tr><td><a href="https://glyptoteket.com/exhibitions/current-exhibitions/palmyra">Palmyra</a></td><td class="n">—</td><td>Надгробные портреты из Пальмиры</td></tr>
+<tr><td><a href="https://glyptoteket.com/exhibitions/current-exhibitions/barye">Barye: Animals Take the Stage</a></td><td class="n">—</td><td>34 маленькие бронзовые скульптуры зверей</td></tr>
+<tr><td>SMK</td><td><a href="https://copenhagencard.com/attractions/851">Couples Therapy (Parterapi)</a></td><td class="n">24.01.2027</td><td>Четыре датских художественных дуэта об отношениях и обществе <span class="tag">уточнить</span></td></tr>
+<tr><td rowspan="5">Луизиана</td><td><a href="https://louisiana.dk/en/exhibition/tracey-emin/">Tracey Emin</a></td><td class="n">18.04.2027</td><td>Ретроспектива за почти 40 лет</td></tr>
+<tr><td><a href="https://louisiana.dk/en/exhibition/remedios-varo/">Remedios Varo</a></td><td class="n"><b>10.01.2027</b></td><td>Испано-мексиканская сюрреалистка, первая большая выставка в европейском музее</td></tr>
+<tr><td><a href="https://louisiana.dk/en/exhibition/c-b-evans-hyperlinks-or/">C.B. Evans: Hyperlinks or It Didn't Happen</a></td><td class="n">10.01.2027</td><td>Видеоинсталляция о цифровых «я» и эмоциях</td></tr>
+<tr><td><a href="https://louisiana.dk/en/exhibition/dreams-have-no-title/">Dreams have no title</a></td><td class="n">17.05.2027</td><td>99 работ из собрания за почти 100 лет</td></tr>
+<tr><td><a href="https://louisiana.dk/en/exhibitions/current/">700 Nimes Road (Catherine Opie)</a></td><td class="n">10.01.2027</td><td>Фотографии дома Элизабет Тейлор</td></tr>
+<tr><td rowspan="3">Музей дизайна</td><td><a href="https://designmuseum.dk/en/exhibition/henrik-vibskov/">Henrik Vibskov: The Exhibition</a></td><td class="n">02.2027</td><td>Мода, музыка, сценография: 25 лет работы</td></tr>
+<tr><td><a href="https://designmuseum.dk/en/exhibition/kim-buck/">LABORATORIUM Kim Buck</a></td><td class="n">09.05.2027</td><td>Как работает ювелир Ким Бук</td></tr>
+<tr><td><a href="https://designmuseum.dk/en/a-festive-christmas-at-the-design-museum/">Рождественский стол Skov Studio</a></td><td class="n">30.12.2026</td><td>Праздничный стол из натурального дерева</td></tr>
+<tr><td rowspan="2">Собрание Давида (бесплатно)</td><td><a href="https://www.davidmus.dk/?culture=en-us">The Art of Desire</a></td><td class="n">02.05.2027</td><td>Османский эротический трактат и его контекст (18+)</td></tr>
+<tr><td><a href="https://www.davidmus.dk/?culture=en-us">Sending all my love</a></td><td class="n">31.01.2027</td><td>Старые открытки с Ближнего Востока, 1900–1940-е</td></tr>
+<tr><td rowspan="2">DAC (архитектура)</td><td><a href="https://dac.dk/en/calendar">So Danish!</a></td><td class="n">—</td><td>Тысяча лет датской архитектуры и дизайна: Пантон, Вегнер, люстра из 81 лампы</td></tr>
+<tr><td><a href="https://dac.dk/en/calendar">Cities for People</a></td><td class="n">18.04.2027</td><td>Город для людей, вместе с Яном Гейлом</td></tr>
+<tr><td>Ордрупгор (Ordrupgaard)</td><td><a href="https://museumordrupgaard.dk/udstillinger/pekka-halonen">Pekka Halonen</a></td><td class="n">10.01.2027</td><td>Финский «Золотой век» живописи; рядом Дом Финна Юля</td></tr>
+<tr><td>Copenhagen Contemporary</td><td><a href="https://copenhagencontemporary.org/en/">Kengo Kuma: Earth | Tree</a></td><td class="n">21.02.2027</td><td>Деревянная инсталляция, в которую можно войти, сделанная с датской фирмой Dinesen</td></tr>
+<tr><td>Royal Copenhagen (бесплатно)</td><td><a href="https://royalcopenhagen.com/pages/christmas-tables-2026">Christmas Tables 2026</a></td><td class="n">декабрь <span class="tag">уточнить</span></td><td>Известные люди накрывают праздничные столы из фарфора</td></tr>
+</table></div>
+<p class="src">проверено 13.12.2026 по сайтам музеев. «—» значит постоянная экспозиция или дата окончания не указана.</p>
+
+<h3>LEGO</h3>
+<ul>
+<li><b>LEGO Store København</b>, Vimmelskaftet 37, прямо на Стрёгете. Пн–Сб 10–18, Вс 11–17. Стена Pick &amp; Build, где кубики продаются на развес, и «фабрика» минифигурок, где можно собрать свою. Вход свободный. Днём бывает очередь, поэтому лучше прийти к открытию. <a href="https://www.lego.com/en-dk/stores/store/copenhagen">lego.com</a></li>
+<li><b>LEGO House</b>, настоящий «дом LEGO» с музеем, находится в Биллунне, в Ютландии, а не в Копенгагене. Туда около 3 часов в одну сторону (поезд до Вейле, потом автобус), поэтому за 3 дня он не реален. <a href="https://legohouse.com/en-gb/plan-your-visit/directions-and-parking/">legohouse.com</a></li>
+</ul>
+
+<!-- ================= МЕЛОЧИ ================= -->
+<h2 id="extras">Полезные мелочи</h2>
+<ul>
+<li><b>Деньги.</b> Наличные почти не нужны. Многие магазины, кафе и рестораны вообще не принимают наличные, а карту или Apple Pay берут почти везде. Валюта — датская крона (kr / DKK).</li>
+<li><b>Чаевые</b> необязательны: обслуживание уже включено в счёт в ресторане, отеле и такси. За отличный сервис можно оставить сколько хотите, твёрдых правил нет.</li>
+<li><b>Экстренный номер: 112</b> (скорая, пожарные, полиция). Полиция по неэкстренным вопросам: 114.</li>
+<li><b>Водопроводная вода</b> питьевая. Это подземная вода, её даже не хлорируют. Пейте из-под крана и не покупайте бутылки.</li>
+<li><b>Световой день</b> короткий: рассвет около <b>08:35</b>, закат около <b>15:38</b>. Прогулки на улице и подъёмы на башни планируйте на светлое время, а музеи, Тиволи и рождественские ярмарки — на вечер.</li>
+</ul>
+<p class="src">проверено 13.12.2026 · <a href="https://www.visitdenmark.com/business-events/news/faq">VisitDenmark FAQ</a> (чаевые, наличные) · <a href="https://politi.dk/en/contact-the-police">politi.dk</a> (112/114) · <a href="https://www.hofor.dk/english/hofor-utilities/water-supply/">HOFOR</a> (вода) · <a href="https://www.timeanddate.com/sun/denmark/copenhagen">timeanddate.com</a> (световой день)</p>
+
+<!-- ================= ИСТОЧНИКИ ================= -->
+<h2 id="sources">Что не удалось проверить</h2>
+<ul>
+<li><span class="tag">уточнить</span> <b>Кристиансборг:</b> официальный сайт kongeligeslotte.dk на реконструкции, магазин билетов не ответил. Цена ~175 DKK за общий билет взята из вторичных источников.</li>
+<li><b>SMK:</b> музей открыт, но сайт smk.dk у нас не открывается. Цена, часы и выставки взяты с copenhagencard.com и visitcopenhagen.com. Зал старых мастеров (1300–1800), похоже, закрыт на перестройку экспозиции. <span class="tag">уточнить</span></li>
+<li><span class="tag">уточнить</span> <b>Тиволи:</b> цена входа зависит от даты. 230 DKK — цена, которую сайт показал при проверке. На ваш день смотрите в магазине на tivoli.dk.</li>
+<li><span class="tag">уточнить</span> <b>Аэропорт:</b> сайт cph.dk был недоступен, поэтому время на контроль безопасности указано по общему правилу.</li>
+<li><span class="tag">уточнить</span> <b>Начало действия City Pass:</b> проверьте время окончания на билете или в приложении сразу при покупке.</li>
+<li>Такси и время в пути на метро с пересадкой — наши оценки (по официальному тарифу и расстоянию).</li>
+</ul>
+
+<footer>
+<p>Цены и расписания меняются. Все цены и правила проверены 13.12.2026 по официальным сайтам (ссылки в каждом разделе). Перед поездкой ещё раз проверьте статус метро на <a href="https://m.dk/en/operation-and-service/status-and-planned-changes/">m.dk</a>.</p>
+</footer>
+
+</main>
+</body>
+</html>
